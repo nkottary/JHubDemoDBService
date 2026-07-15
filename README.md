@@ -11,6 +11,8 @@ A DuckDB.jl based database service for deployment demos on JuliaHub.
 - Serves on port 8081 so mention that in the project deployment settings so that the port is proxied correctly.
 - **Reserve a DNS name from your "Preferences" page on JuliaHub. Use that DNS name for the project deployment. You need to select "reserved" in the project deployment settings for "DNS" then select the reserved name from the dropdown. Use this DNS name to connect to the database from other deployments.**
 
+![DNS settings](dns_settings.png)
+
 #### Health check
 
 There is no HTTP response on `/` so clicking "Connect" won't give you a response. Try `/health` to check whether the service is running correctly.
