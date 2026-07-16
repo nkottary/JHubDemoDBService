@@ -16,3 +16,9 @@ A DuckDB.jl based database service for deployment demos on JuliaHub.
 #### Health check
 
 There is no HTTP response on `/` so clicking "Connect" won't give you a response. Try `/health` to check whether the service is running correctly.
+
+#### Other services in this demo
+
+- An instrument simulator that writes data to this database service [JHubDemoInstrumentSimulator](https://github.com/nkottary/JHubDemoInstrumentSimulator)
+- A data processor that does some calculations: [JHubDemoDataProcessor](https://github.com/nkottary/JHubDemoDataProcessor)
+- WebServer to display dashboard: [JHubDemoWebServer](https://github.com/nkottary/JHubDemoWebServer)
